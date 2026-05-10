@@ -1,0 +1,58 @@
+
+> deck-designer@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3003
+
+ ✓ Starting...
+ ✓ Ready in 2.3s
+ ○ Compiling /[[...slug]] ...
+ ✓ Compiled /[[...slug]] in 6.4s (852 modules)
+ GET /workspace 200 in 7716ms
+ ✓ Compiled in 518ms (388 modules)
+ ✓ Compiled in 348ms (388 modules)
+ ✓ Compiled in 316ms (388 modules)
+ ✓ Compiled in 274ms (388 modules)
+ ✓ Compiled in 214ms (388 modules)
+ ✓ Compiled in 194ms (388 modules)
+ ✓ Compiled in 265ms (388 modules)
+ ✓ Compiled in 194ms (388 modules)
+ ✓ Compiled in 226ms (388 modules)
+ ✓ Compiled in 293ms (388 modules)
+ ✓ Compiled in 283ms (388 modules)
+ ✓ Compiled in 231ms (388 modules)
+ ✓ Compiled in 218ms (388 modules)
+ ✓ Compiled in 249ms (388 modules)
+ ✓ Compiled in 360ms (388 modules)
+ ✓ Compiled in 224ms (388 modules)
+ ✓ Compiled in 528ms (388 modules)
+ ✓ Compiled in 831ms (402 modules)
+ ✓ Compiled in 266ms (402 modules)
+iled in 214ms (388 modules)
+ ✓ Compiled in 270ms (388 modules)
+ ✓ Compiled in 175ms (388 modules)
+ ✓ Compiled in 252ms (388 modules)
+ ✓ Compiled in 315ms (388 modules)
+ ✓ Compiled in 386ms (388 modules)
+ ✓ Compiled in 237ms (388 modules)
+ ✓ Compiled in 245ms (3 GET /_next/static/webpack/3a4a160b4d433368.webpack.hot-update.json 200 in 539ms
+ GET / ✓ Compiled in 687ms (402 modules)
+ ✓ Compiled in 142ms (402 modules)
+ ✓ Compiled in 159ms (402 modules)
+ ✓ Compiled in 219ms (402 modules)
+ ✓ Compiled in 188ms (402 modules)
+ ✓ Compiled in 205ms (405 modules)
+ ✓ Compiled in 240ms (407 modules)
+ ✓ Compiled in 331ms (415 modules)
+ ✓ Compiled in 170ms (415 modules)
+ ✓ Compiled in 567ms (415 modules)
+ ✓ Compiled in 165ms (415 modules)
+s)
+ ✓ Compiled in 184ms (587 modules)
+ ✓ Compiled in 239ms (590 modules)
+ ✓ Compiled in 266ms (592 modules)
+ ✓ Compiled in 335ms (600 modules)
+ ✓ Compiled in 163ms (600 modules)
+ ✓ Compiled in 530ms (600 modules)
+ ✓ Compiled in 182ms (600 modules)
