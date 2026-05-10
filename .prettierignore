@@ -1,0 +1,9 @@
+.next
+node_modules
+coverage
+dist
+tmp-next-scaffold
+supabase/.temp
+supabase/.branches
+src/app/fonts
+package-lock.json
