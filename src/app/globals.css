@@ -9,6 +9,52 @@
     text-wrap: balance;
   }
 
+  .dd-skip-link {
+    position: fixed;
+    top: 1rem;
+    left: 1rem;
+    z-index: 9999;
+    transform: translateY(-150%);
+    border: 1px solid #d4a373;
+    border-radius: 4px;
+    background: #121113;
+    color: #f3f0ea;
+    padding: 0.75rem 1rem;
+    font-size: 0.875rem;
+    box-shadow: 0 0 0 4px rgba(212, 163, 115, 0.24);
+    transition: transform 160ms ease;
+  }
+
+  .dd-skip-link:focus {
+    transform: translateY(0);
+    outline: 3px solid #f3f0ea;
+    outline-offset: 3px;
+  }
+
+  .dd-focus-ring {
+    outline: none;
+  }
+
+  .dd-focus-ring:focus-visible {
+    outline: 3px solid #f3f0ea;
+    outline-offset: 3px;
+    box-shadow:
+      0 0 0 6px rgba(212, 163, 115, 0.32),
+      0 0 32px rgba(212, 163, 115, 0.28);
+  }
+
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border-width: 0;
+  }
+
   .dd-skeleton {
     position: relative;
     overflow: hidden;
@@ -30,8 +76,33 @@
     }
   }
 
+  .dd-card-reveal {
+    animation: dd-card-reveal 900ms ease both;
+  }
+
+  @keyframes dd-card-reveal {
+    0% {
+      opacity: 0;
+      filter: blur(16px);
+      transform: scale(1.025);
+    }
+    60% {
+      opacity: 1;
+      filter: blur(4px);
+    }
+    100% {
+      opacity: 1;
+      filter: blur(0);
+      transform: scale(1);
+    }
+  }
+
   @media (prefers-reduced-motion: reduce) {
     .dd-skeleton::after {
+      animation: none;
+    }
+
+    .dd-card-reveal {
       animation: none;
     }
   }

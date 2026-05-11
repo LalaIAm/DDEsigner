@@ -35,10 +35,16 @@ function StatusIcon({ status }: { status: GenerationStepStatus }) {
 }
 
 export function GenerationProgress({
+  activeCount,
+  estimatedTimeRemaining,
   progress,
+  repairedCount,
   steps,
 }: {
+  activeCount?: number;
+  estimatedTimeRemaining?: string;
   progress: number;
+  repairedCount?: number;
   steps: GenerationStep[];
 }) {
   const boundedProgress = Math.max(0, Math.min(progress, 100));
@@ -63,6 +69,31 @@ export function GenerationProgress({
           style={{ width: `${boundedProgress}%` }}
         />
       </div>
+
+      {(estimatedTimeRemaining ||
+        typeof activeCount === "number" ||
+        typeof repairedCount === "number") && (
+        <div className="mt-4 grid gap-2 rounded-[16px] border border-[#2A2830] bg-[#121113]/55 p-3 font-[var(--font-body)] text-xs text-[#8E8A97]">
+          {typeof activeCount === "number" && (
+            <div className="flex items-center justify-between gap-3">
+              <span>Active queue</span>
+              <span className="text-[#F3F0EA]">{activeCount} cards</span>
+            </div>
+          )}
+          {estimatedTimeRemaining && (
+            <div className="flex items-center justify-between gap-3">
+              <span>Estimated remaining</span>
+              <span className="text-[#D4A373]">{estimatedTimeRemaining}</span>
+            </div>
+          )}
+          {typeof repairedCount === "number" && (
+            <div className="flex items-center justify-between gap-3">
+              <span>Quality repairs</span>
+              <span className="text-[#BFD5C0]">{repairedCount} improved</span>
+            </div>
+          )}
+        </div>
+      )}
 
       <ol className="mt-5 grid gap-3">
         {steps.map((step) => (

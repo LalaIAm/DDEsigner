@@ -93,6 +93,12 @@ export function AppShell() {
 
   return (
     <div className="min-h-screen bg-[#121113] text-[#F3F0EA]">
+      <a className="dd-skip-link" href="#main-content">
+        Skip to main content
+      </a>
+      <a className="dd-skip-link left-44" href="#primary-navigation">
+        Skip to primary navigation
+      </a>
       <div className="flex min-h-screen gap-6 p-4 md:p-6">
         <aside className="sticky top-6 hidden h-[calc(100vh-48px)] w-72 shrink-0 flex-col rounded-[24px] border border-[#2A2830] bg-[#1B1A1F] p-4 shadow-[0_24px_80px_rgba(0,0,0,0.45)] md:flex">
           <div className="flex items-center gap-3 border-b border-[#2A2830] px-2 pb-5">
@@ -109,7 +115,11 @@ export function AppShell() {
             </div>
           </div>
 
-          <nav aria-label="Primary" className="mt-5 flex flex-1 flex-col gap-2">
+          <nav
+            id="primary-navigation"
+            aria-label="Primary"
+            className="mt-5 flex flex-1 flex-col gap-2"
+          >
             {navigationItems.map((item) => (
               <AppShellNavLink key={item.href} {...item} />
             ))}
@@ -143,7 +153,9 @@ export function AppShell() {
           </header>
 
           <main
+            id="main-content"
             key={location.pathname}
+            tabIndex={-1}
             className="flex-1 animate-in fade-in-0 slide-in-from-bottom-2 duration-200"
           >
             <div className="mx-auto w-full max-w-6xl px-1 py-6 md:px-2 md:py-8">
